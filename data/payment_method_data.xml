@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="payment_method_tilopay" model="payment.method">
+        <field name="name">Tilopay</field>
+        <field name="code">tilopay</field>
+        <field name="supported_country_ids" eval="[Command.set([])]"/>
+        <field name="supported_currency_ids" eval="[Command.set([])]"/>
+    </record>
+</odoo>
